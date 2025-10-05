@@ -687,40 +687,6 @@ function init() {
         context.fillRect(0, 0, canvas.width, canvas.height);
         
 
-        context.font = 'bold 28px "Times New Roman", serif';
-        context.fillStyle = 'rgba(255, 255, 255, 0.95)'; // Crisp white
-        context.textAlign = 'center';
-        context.textBaseline = 'middle';
-        context.fillText('Center for Secure and Reliable Space Communications', canvas.width / 2, canvas.height / 2 - 8);
-        
-
-        context.font = 'italic 18px "Times New Roman", serif';
-        context.fillStyle = 'rgba(255, 255, 255, 0.85)';
-        context.fillText('(CSC)', canvas.width / 2, canvas.height / 2 + 12);
-        
-
-        const flagWidth = 50;
-        const flagHeight = 30;
-        const flagX = canvas.width / 2 + 400; // Position further to the right of text
-        const flagY = canvas.height / 2;
-        
-
-        context.fillStyle = '#FF0000'; // Bright red
-        context.fillRect(flagX - flagWidth/2, flagY - flagHeight/2, flagWidth, flagHeight);
-        
-
-        context.fillStyle = '#FFFFFF';
-        context.fillRect(flagX - flagWidth/2 + flagWidth * 0.3, flagY - flagHeight/2, flagWidth * 0.15, flagHeight);
-        
-
-        context.fillRect(flagX - flagWidth/2, flagY - flagHeight/2 + flagHeight * 0.4, flagWidth, flagHeight * 0.2);
-        
-
-        context.fillStyle = '#00205B'; // Norwegian blue
-        context.fillRect(flagX - flagWidth/2 + flagWidth * 0.35, flagY - flagHeight/2, flagWidth * 0.05, flagHeight);
-        
-
-        context.fillRect(flagX - flagWidth/2, flagY - flagHeight/2 + flagHeight * 0.45, flagWidth, flagHeight * 0.1);
         
         const texture = new THREE.CanvasTexture(canvas);
         const material = new THREE.MeshBasicMaterial({
